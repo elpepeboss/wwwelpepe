@@ -27,7 +27,9 @@ jobs:
             set sftp:auto-confirm yes;
             set net:max-retries 2;
             set net:timeout 20;
-            mirror --reverse --verbose --parallel=4 \
+            mirror --reverse --delete --verbose --parallel=4 \
+              --exclude '^\.well-known/' \
+              --exclude '^\.ovhconfig$' \
               --exclude '^\.git/' \
               --exclude '^\.github/' \
               --exclude '^\.gitignore$' \
