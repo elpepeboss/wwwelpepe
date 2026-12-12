@@ -1,0 +1,19 @@
+# IDE (JetBrains)
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+*~
+
+# Sekrety / lokalne ustawienia
+.env
+.env.*
+
+# Na przyszłość, gdyby doszedł npm/build
+node_modules/
+dist/
