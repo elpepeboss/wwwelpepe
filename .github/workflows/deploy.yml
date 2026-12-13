@@ -36,6 +36,7 @@ jobs:
               --exclude '^\.idea/' \
               --exclude '\.iml$' \
               --exclude '^README\.md$' \
+              --exclude '^\.editorconfig$' \
               ./ www/;
             bye
           "
